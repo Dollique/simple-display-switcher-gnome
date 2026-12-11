@@ -5,5 +5,5 @@
   "settings-schema": "org.gnome.shell.extensions.simple-display-switcher",
   "url": "https://github.com/Dollique/simple-display-switcher-gnome",
   "uuid": "simple-display-switcher@dollique.com",
-  "version": 1
+  "version": 2
 }
